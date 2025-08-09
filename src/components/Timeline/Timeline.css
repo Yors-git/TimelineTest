@@ -1,0 +1,164 @@
+.timeline {
+	width: 100%;
+	user-select: none;
+	font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+	display: flex;
+	flex-direction: column;
+}
+
+.timeline__toolbar {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 8px 12px;
+	border-bottom: 1px solid #eee;
+	background: #fff;
+}
+
+.timeline__btn {
+	appearance: none;
+	border: 1px solid #ddd;
+	background: #fff;
+	padding: 4px 10px;
+	border-radius: 6px;
+	cursor: pointer;
+	line-height: 1;
+	font-size: 13px;
+}
+
+.timeline__btn:hover {
+	border-color: #bbb;
+}
+
+.timeline__range {
+	margin-left: auto;
+	font-size: 12px;
+	color: #555;
+}
+
+.timeline__range-sep {
+	padding: 0 6px;
+}
+
+.timeline__main {
+	display: flex;
+	flex-direction: column;
+	align-items: stretch;
+}
+
+.timeline__canvas {
+	min-height: 120px;
+	max-height: 400px;
+	overflow-x: auto;
+	overflow-y: hidden;
+	background: #fff;
+}
+
+.timeline__strip {
+	height: auto;
+}
+
+.timeline__axis-bg {
+	fill: #fff;
+}
+
+.timeline__axis-border {
+	stroke: #eee;
+	stroke-width: 1;
+}
+
+.timeline__axis-tick {
+	stroke: #ddd;
+	stroke-width: 1;
+}
+
+.timeline__axis-label {
+	font-size: 12px;
+	fill: #333;
+}
+
+.timeline__grid-line {
+	stroke: #f4f4f4;
+	stroke-width: 1;
+}
+
+.timeline__grid-line--month {
+	stroke: #e9e9e9;
+	stroke-width: 2;
+}
+
+.timeline__lane-divider {
+	stroke: #eee;
+	stroke-dasharray: 3 4;
+}
+
+.timeline__item-rect {
+	fill: #e9f0ff;
+	stroke: #bcd2ff;
+	stroke-width: 1;
+}
+
+.timeline__item-group:hover .timeline__item-rect {
+	stroke: #5b8cff;
+	stroke-width: 2;
+}
+
+.timeline__item-text {
+	font-size: 12px;
+	fill: #1f2b3a;
+	pointer-events: none;
+}
+
+.timeline__editor {
+	width: 100%;
+	margin-top: 16px;
+}
+
+.timeline__editor-header {
+	display: flex;
+	align-items: center;
+	margin-bottom: 12px;
+}
+
+.timeline__editor-title {
+	font-weight: 600;
+	font-size: 14px;
+}
+
+.timeline__editor-close {
+	margin-left: auto;
+	border: 1px solid #ddd;
+	background: #fff;
+	border-radius: 6px;
+	padding: 2px 8px;
+	cursor: pointer;
+}
+
+.timeline__field {
+	display: grid;
+	gap: 6px;
+	margin-bottom: 10px;
+}
+
+.timeline__label {
+	font-size: 12px;
+	color: #444;
+}
+
+.timeline__input {
+	border: 1px solid #ddd;
+	border-radius: 6px;
+	padding: 6px 8px;
+	font-size: 13px;
+	background: #fff;
+}
+
+.timeline__hint {
+	font-size: 12px;
+	color: #a33;
+	margin-top: 2px;
+}
+
+.timeline__editor-actions {
+	margin-top: 12px;
+}
